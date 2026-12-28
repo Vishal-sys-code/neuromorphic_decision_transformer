@@ -21,7 +21,8 @@ from .phase1_integration_with_sdt import (
 )
 
 # Version and phase tracking
-__version__ = "0.1.0"
+from offline_rl import __version__
+
 __phase__ = "Phase 1: Adaptive Spiking Windows"
 
 # Main exports for external use

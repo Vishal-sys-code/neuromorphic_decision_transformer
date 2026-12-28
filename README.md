@@ -61,10 +61,31 @@ cd neuromorphic_decision_transformer
 
 # Install core dependencies natively
 pip install -r requirements.txt
+
+# Install dependencies for the MuJoCo offline-RL pipeline
+pip install -r requirements-mujoco.txt
 ```
 
 > [!TIP]
 > For deploying the documentation locally via Sphinx, execute `make html` inside the `/docs` directory!
+
+### Python API
+
+The `offline_rl` package is the supported entry point for MuJoCo model, training,
+and evaluation workflows. Its public API is intentionally small:
+
+```python
+from offline_rl import (
+    ContinuousSnnDecisionTransformer,
+    SNNDTMuJoCo,
+    evaluate_mujoco,
+    get_env_dims,
+    train_offline,
+)
+```
+
+The repository version is maintained in `VERSION` and exposed as
+`offline_rl.__version__`.
 
 ---
 

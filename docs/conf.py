@@ -2,14 +2,18 @@
 
 import os
 import sys
+from pathlib import Path
+
 # Insert the source path for autodoc
 sys.path.insert(0, os.path.abspath('../snn-dt/src'))
 
 project = 'Spiking Decision Transformer'
 copyright = '2025, DeepBrain Labs'
 author = 'Vishal Pandey & Debasmita Biswas / DeepBrain Labs'
-version = '1.0'
-release = '1.0'
+version = (Path(__file__).resolve().parents[1] / "VERSION").read_text(
+    encoding="utf-8"
+).strip()
+release = version
 
 # -- General configuration ---------------------------------------------------
 
